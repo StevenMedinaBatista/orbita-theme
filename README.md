@@ -10,7 +10,10 @@ Azul nocturno para el fondo, lavanda para la estructura del código y menta para
 
 <a href="https://marketplace.visualstudio.com/items?itemName=StevenMedinaBatista.orbita-theme"><img src="images/marketplace.png" width="380" alt="Instalar Órbita Theme desde Visual Studio Marketplace"></a>
 
-[Descargar VSIX](https://github.com/StevenMedinaBatista/orbita-theme/releases/download/v1.0.0/orbita-theme-1.0.0.vsix) · [Instalación](#instalación) · [Paleta](#paleta) · [Terminal integrada](#terminal-integrada) · [Versiones](https://github.com/StevenMedinaBatista/orbita-theme/releases)
+<a href="https://github.com/StevenMedinaBatista/orbita-theme/releases/latest/download/orbita-theme.vsix"><img src="images/download.png" width="340" alt="Descargar el último VSIX de Órbita Theme"></a>
+
+<!-- Adjuntar orbita-theme.vsix a cada versión estable para mantener la descarga directa. -->
+[Instalación](#instalación) · [Paleta](#paleta) · [Terminal integrada](#terminal-integrada) · [Versiones](https://github.com/StevenMedinaBatista/orbita-theme/releases)
 
 </div>
 
@@ -30,7 +33,7 @@ También puedes instalar la extensión desde la terminal y después seleccionar 
 code --install-extension StevenMedinaBatista.orbita-theme
 ```
 
-**Instalación manual.** [Descarga el VSIX de GitHub](https://github.com/StevenMedinaBatista/orbita-theme/releases/download/v1.0.0/orbita-theme-1.0.0.vsix). En **Extensiones**, abre el menú **…**, elige **Instalar desde VSIX…** y selecciona el archivo descargado.
+**Instalación manual.** [Descarga el último VSIX de GitHub](https://github.com/StevenMedinaBatista/orbita-theme/releases/latest/download/orbita-theme.vsix). En **Extensiones**, abre el menú **…**, elige **Instalar desde VSIX…** y selecciona el archivo descargado.
 
 Para volver a tu tema anterior, abre el selector con **Ctrl+K** y después **Ctrl+T** en Windows o Linux. En macOS usa **⌘K** y después **⌘T**.
 

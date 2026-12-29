@@ -10,7 +10,7 @@
   "bugs": {
     "url": "https://github.com/StevenMedinaBatista/orbita-theme/issues"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "StevenMedinaBatista",
   "engines": {
     "vscode": "^1.90.0"
