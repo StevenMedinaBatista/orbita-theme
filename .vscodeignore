@@ -1,0 +1,6 @@
+.vscode/**
+.gitignore
+.gitattributes
+*.vsix
+*.svg
+**/.DS_Store

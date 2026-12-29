@@ -1,0 +1,41 @@
+{
+  "name": "orbita-theme",
+  "displayName": "Órbita Theme",
+  "description": "Pastel Night para Visual Studio Code. Fondo azul nocturno, sintaxis pastel y colores ANSI para la terminal integrada.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StevenMedinaBatista/orbita-theme.git"
+  },
+  "homepage": "https://github.com/StevenMedinaBatista/orbita-theme#readme",
+  "bugs": {
+    "url": "https://github.com/StevenMedinaBatista/orbita-theme/issues"
+  },
+  "version": "1.0.0",
+  "publisher": "StevenMedinaBatista",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "orbita",
+    "pastel",
+    "night",
+    "dark"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#19192C",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Órbita — Pastel Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/orbita-color-theme.json"
+      }
+    ]
+  }
+}
